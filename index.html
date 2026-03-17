@@ -3,37 +3,43 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MKS Engineering & Construction</title>
+    <title>RUAHVAC</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
 <!-- ================= HEADER ================= -->
 <header>
-    <div class="container">
-        <div class="logo">
-            <h1>MKS Engineering & Construction</h1>
-        </div>
+  <div class="container">
 
-        <nav>
-            <ul>
-                <li><a href="index.html" class="active">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="services.html">Services</a></li>
-                <li><a href="projects.html">Projects</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
+    <div class="logo">
+      <div class="logo-box">
+        <img src="images/logo.png" class="logo-img" alt="RUAHVAC Logo">
+      </div>
     </div>
+
+    <!-- Hamburger (mobile only) -->
+    <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="projects.html">Our Clients</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+  </div>
 </header>
 
 <!-- ================= HERO SECTION ================= -->
 <section class="hero">
     <div class="hero-overlay">
-        <h2>All Kind of Engineering and Construction Needs under One Roof</h2>
+        <h2>Reliable Household Appliance Services Under One Roof</h2>
         <p>
-            Reliable engineering, fabrication, and construction services with
-            quality, safety, and integrity.
+            Professional installation, maintenance, and repair services for home appliances with safety, quality, and reliability.
         </p>
         <a href="contact.html" class="btn">Contact Us</a>
     </div>
@@ -45,59 +51,43 @@
         <h2>Our Services</h2>
 
         <div class="services-grid">
-            <div class="service-card">Civil Construction</div>
-            <div class="service-card">Electrical Works</div>
-            <div class="service-card">Fabrication</div>
-            <div class="service-card">Structural Works</div>
-            <div class="service-card">Interior & Exterior</div>
+            <div class="service-card active" data-service="ac">Air Conditioner</div>
+            <div class="service-card" data-service="fridge">Refrigerator</div>
+            <div class="service-card" data-service="heater">Water Heater</div>
+            <div class="service-card" data-service="inverter">Inverter & Battery</div>
+            <div class="service-card" data-service="light">Light Appliances</div>
         </div>
     </div>
 </section>
 
 <!-- ================= SERVICES DETAILS (INTERACTIVE) ================= -->
-<section class="services-content">
+<section class="services-content" id="servicesContent">
     <div class="container">
 
-        <div class="service-detail active" id="civil">
-            <h3>Civil Work</h3>
-            <p>
-                Complete civil construction services including foundations,
-                earthwork, concreting, road work, and infrastructure development
-                with strict quality standards.
-            </p>
-        </div>
+        <div class="service-detail active" id="ac">
+  <h3>Air Conditioner</h3>
+  <p>Installation, gas charging, leak fixing, and AC maintenance services.</p>
+</div>
 
-        <div class="service-detail" id="electrical">
-            <h3>Electrical Work</h3>
-            <p>
-                Industrial wiring, panel installation, power distribution,
-                maintenance, and safety-compliant electrical systems.
-            </p>
-        </div>
+<div class="service-detail" id="fridge">
+  <h3>Refrigerator</h3>
+  <p>Cooling issues, compressor checks, gas refill, and general servicing.</p>
+</div>
 
-        <div class="service-detail" id="fabrication">
-            <h3>Fabrication Work</h3>
-            <p>
-                Heavy and light fabrication, steel structures, industrial sheds,
-                and custom fabrication solutions.
-            </p>
-        </div>
+<div class="service-detail" id="heater">
+  <h3>Water Heater</h3>
+  <p>Heating issues, thermostat replacement, and safety checks.</p>
+</div>
 
-        <div class="service-detail" id="structural">
-            <h3>Structural Work</h3>
-            <p>
-                Design and erection of steel frameworks, warehouses, factory
-                buildings, and industrial structures.
-            </p>
-        </div>
+<div class="service-detail" id="inverter">
+  <h3>Inverter & Battery</h3>
+  <p>Battery replacement, backup issues, and inverter servicing.</p>
+</div>
 
-        <div class="service-detail" id="interior">
-            <h3>Interior & Exterior</h3>
-            <p>
-                Professional interior and exterior finishing solutions including
-                painting, cladding, and aesthetic enhancements.
-            </p>
-        </div>
+<div class="service-detail" id="light">
+  <h3>Light Appliances</h3>
+  <p>Fan, mixer, microwave, and small appliance repairs.</p>
+</div>
 
     </div>
 </section>
@@ -227,53 +217,110 @@
         </div>
     </div>
 </section>
-<section class="cta-section">
+<section class="cta-section" id="ctaSection">
   <div class="container">
-    <h2>Ready to Start Your Project?</h2>
-    <p>
-      Contact MKS Engineering & Construction today for reliable,
-      cost-effective engineering and construction solutions.
+
+    <h2 id="ctaTitle">Before You Call Us – Quick User Check-Up</h2>
+
+    <p id="ctaIntro">
+      We support the Right to Repair. Try these simple checks before booking a service.
     </p>
-    <a href="contact.html" class="btn">Get a Free Consultation</a>
+
+    <ul id="ctaList" style="max-width:600px;margin:20px auto;text-align:left;line-height:1.8;">
+      <li>✔ Check power supply and switches</li>
+      <li>✔ Ensure plugs and sockets are secure</li>
+      <li>✔ Clean or inspect filters (if accessible)</li>
+      <li>✔ Restart the appliance once</li>
+      <li>✔ Note any error lights, sounds, or smells</li>
+    </ul>
+
+    <p id="ctaFooter" style="margin-top:20px;">
+      If the issue still continues, our technician will inspect and guide you before any repair.
+    </p>
+
+    <a id="ctaBtn"
+       href="https://wa.me/917395901110"
+       target="_blank"
+       class="btn">
+      Contact RUAHVAC
+    </a>
+
   </div>
 </section>
 
 <!-- ================= CONTACT SECTION ================= -->
 <section class="contact-section" id="contact">
   <div class="container">
-    <h2>Get in Touch</h2>
-    <p>Looking for engineering or construction services? Contact us now.</p>
 
-    <div class="contact-grid">
-      <!-- CONTACT INFO -->
-      <div class="contact-info">
-        <h3>MKS Engineering & Construction</h3>
-        <p><strong>Phone:</strong> +91 7373553574</p>
-        <p><strong>Email:</strong> mksengineering@email.com</p>
-        <p><strong>Location:</strong> Puducherry, India</p>
-        <p>Working Hours: Mon – Sat (9 AM – 6 PM)</p>
+    <h2>Get in Touch</h2>
+    <p>We’re here to help with your household appliance service needs.</p>
+
+    <div class="contact-center">
+
+      <h2 class="company-title">RUAHVAC</h2>
+
+      <!-- CONTACT DETAILS -->
+      <p>
+        <strong>Phone:</strong>
+        <a href="tel:+917395901110" class="contact-link">+91 7395901110</a>
+      </p>
+
+      <p>
+        <strong>Email:</strong>
+        <a href="mailto:business@manicksmep.com" class="contact-link">
+          business@manicksmep.com
+        </a>
+      </p>
+
+      <p>
+        <strong>Location:</strong>
+        <a href="https://maps.app.goo.gl/uKmKHxiXcJVpNuXA9?g_st=iw"
+           target="_blank"
+           class="contact-link">
+          Tambaram, India
+        </a>
+      </p>
+
+      <p><strong>Working Hours:</strong> Mon – Fri (9 AM – 6 PM)</p>
+
+      <!-- SERVICE AREAS -->
+      <div class="service-areas">
+        <h4>Service Areas</h4>
+        <p>
+          Chennai • Tambaram • Velachery • Pallavaram • OMR & Nearby Areas
+        </p>
       </div>
 
-      <!-- CONTACT FORM -->
-      <form class="contact-form" action="https://formspree.io/f/xbjvkvpj" method="POST">
-        <input type="text" name="name" placeholder="Your Name" required>
-        <input type="email" name="email" placeholder="Your Email" required>
-        <input type="text" name="phone" placeholder="Phone Number" required>
-        <textarea name="message" placeholder="Your Requirement" required></textarea>
-        <button type="submit">Send Enquiry</button>
-      </form>
+      <!-- QUICK ACTION BUTTONS -->
+      <div class="quick-actions">
+        <a href="tel:+917395901110" class="btn call-btn">Call Now</a>
+
+        <a href="https://wa.me/917395901110"
+           target="_blank"
+           class="btn whatsapp-btn">
+          WhatsApp
+        </a>
+
+        <a href="https://maps.app.goo.gl/uKmKHxiXcJVpNuXA9?g_st=iw"
+           target="_blank"
+           class="btn direction-btn">
+          Get Directions
+        </a>
+      </div>
+
     </div>
+
   </div>
 </section>
-<!-- ================= WHATSAPP FLOAT ================= 
-<a href="https://wa.me/91 7373553574" class="whatsapp-float" target="_blank">
+<!-- ================= WHATSAPP FLOAT ================= -->
+<a href="https://wa.me/917395901110" class="whatsapp-float" target="_blank">
   WhatsApp Us
-</a>-->
+</a>
 
 <!-- ================= FOOTER ================= -->
 <footer>
     <div class="container">
-        <p>© 2025 MKS Engineering & Construction. All Rights Reserved.</p>
+        <p>© 2026 RUAHVAC. All Rights Reserved.</p>
     </div>
 </footer>
 
